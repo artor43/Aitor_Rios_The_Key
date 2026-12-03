@@ -1098,6 +1098,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 710919076}
+  - component: {fileID: 710919077}
   m_Layer: 0
   m_Name: game_manager
   m_TagString: Untagged
@@ -1120,6 +1121,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &710919077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 710919075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d8529442d951fd45ae88988adf68743, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cuadrados: []
+  coinscounter: {fileID: 1477259920}
+  monedasRecogidas: 0
+  coinscollected: 0
 --- !u!4 &726632177 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1693081902049910106, guid: b7486d26b22bde64e9eaa38745d25f17, type: 3}
@@ -2829,6 +2846,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 7195634374508362585, guid: bc0d630148780de4abb37cf1c6cc5aea, type: 3}
+      propertyPath: manager
+      value: 
+      objectReference: {fileID: 710919077}
     - target: {fileID: 7195634374508362585, guid: bc0d630148780de4abb37cf1c6cc5aea, type: 3}
       propertyPath: gravedad
       value: -9.81

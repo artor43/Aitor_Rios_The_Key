@@ -13,7 +13,7 @@ public class player_controller : MonoBehaviour
     public float gravedad = -9.81f;
     public float velocidadVertical = 0f;
     float moneda;
-
+   public game_manager manager;
     void Start()
     {
         cc = GetComponent<CharacterController>();
@@ -51,8 +51,10 @@ public class player_controller : MonoBehaviour
                 moneda += 1;
                 //mostrar en consola texto de cuantas monedas tienes
                 Debug.Log("moneda" + moneda);
+                
                 //destruir moneda
                 Destroy(hit.gameObject);
+                manager.collectcoin();
             }
         }
 
